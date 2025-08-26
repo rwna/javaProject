@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart Products</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/all.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/cartproduct.css"> <!-- صفحة CSS الخاصة بالسلة -->
+</head>
+<body>
+   <!-- HEADER (نفس تصميم الصفحة الرئيسية) -->
+   <header>
+       <nav class="navbar navbar-expand-sm">
+           <div class="container-fluid">
+               <a class="navbar-brand" href="index.html">
+                   <img src="images/logo.png" alt="Logo" class="rounded-pill" style="width:100px;">
+               </a>
+               <ul class="navbar-nav" id="links">
+                   <li class="nav-item"><a href="login.html"><button class="btn header-btn">login</button></a></li>
+                   <li class="nav-item"><a href="register.html"><button class="btn header-btn">register</button></a></li>
+               </ul>
+               <ul id="user-info" class="d-flex">
+                   <li><a href="#" id="user"></a></li>
+                   <li class="shopping-cart">
+                       <i class="fa fa-shopping-cart"></i>
+                       <span id="cart-count">0</span>
+                       <span class="badge"></span>
+                   </li>
+                   <li><a href="#" id="logout">log out</a></li>
+               </ul>
+           </div>
+       </nav>
+   </header>
+
+   <!-- MAIN CART CONTENT -->
+   <section class="home">
+       <div class="container-fluid">
+           <div class="products">
+            
+
+                   <!-- CART ITEMS -->
+                   <main class="cart-container" id="cart-container">
+                          <div class="row d-flex justify-content-center">
+                 <div class="col-lg-4 col-md-6 col-sm-12 "></div>
+                          </div>
+                   </main>
+            
+                   <!-- TOTAL PRICE -->
+                   <div class="total-price-container mt-4">
+                       <h3>Total Price: $<span id="total-price">0</span></h3>
+                   </div>
+
+                   <hr>
+
+                   <!-- FAVORITE ITEMS -->
+                   <div class="favorite-items mt-3">
+                       <h4>Favorite Items</h4>
+                       <!-- <div class="favorite-items-line">lol</div> -->
+                       <div class="favorite-grid" id="favorite-grid">
+                        <div class="row d-flex justify-content-center">
+                             <div class="col-lg-4 col-md-6 col-sm-12 "></div>
+
+                        </div>
+                       </div>
+                   </div>
+               </div>
+           </div>
+       </div>
+   </section>
+
+   <!-- SCRIPTS -->
+   <script src="js/bootstrap.bundle.min.js"></script>
+   <script src="js/cdnjs.cloudflare.com_ajax_libs_popper.js_1.11.0_umd_popper.min.js"></script>
+   <script src="js/code.jquery.com_jquery-3.7.1.min.js"></script>
+   <script src="js/CartProducts.js"></script>
+   <script src="js/user.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,131 @@
+/* CART CONTAINER */
+.cart-container {
+    width: 80%;
+    margin: 20px auto;
+}
+
+/* CART ITEM */
+.cart-item {
+    background-color: #fff;
+    /* display: flex; */
+   
+    padding: 10px;
+    margin-bottom: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    justify-content: start
+}
+.cart-item:hover {
+    border: 1px solid rgb(204, 132, 200);
+    transform: scale(1.01);
+}
+.cart-item img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    margin-right: 10px;
+}
+.cart-item h4 {
+    margin: 0;
+    font-size: 16px;
+}
+.cart-item p {
+    margin: 2px 0;
+}
+.cart-actions {
+   display:flex; 
+   justify-content:space-between;
+   align-items:center;
+    gap: 5px;
+    margin-top: 5px;
+}
+.cart-actions .btn-remove{
+    border:1px solid rgb(209, 46, 155);
+    padding: 5px 8px;
+    align-self:flex-end;
+    color: rgb(209, 46, 155);
+}
+.cart-actions .btn-remove:hover{
+background-color: rgb(209, 46, 155);
+color: #fff;
+
+}
+.cart-actions button {
+    border: 1px solid #ccc;
+    padding: 2px 6px;
+    background-color: #fff;
+    cursor: pointer;
+}
+.cart-actions button:hover {
+    background-color: #ccc;
+
+}
+#cart-count{
+    color: rgb(24, 187, 187);
+}
+/* TOTAL PRICE */
+.total-price-container {
+    width: 80%;
+    margin: 20px auto;
+}
+.total-price-container h3{
+    text-align: center;
+    color: rgb(72, 10, 80);
+}
+/******************* FAVORITE ITEMS *************************************/
+.favorite-items {
+    width: 90%;
+    margin: 20px auto;
+}
+
+.favorite-items h4{
+    text-align: center;
+    color: rgb(72, 10, 80);
+    position: relative;
+margin-bottom: 30px;
+
+}
+.favorite-items h4::after{
+ content: "";
+ position: absolute;
+   width: 100px;
+   height: 3px;
+   background-color: rgb(236, 34, 128) !important;
+  /* right: 190px; */
+   bottom: -7px;
+   right:350px;
+   text-align: center;
+
+
+}
+
+.favorite-grid .favorite-item {
+    gap: 10px;
+    margin-bottom: 20px;
+    background: #fff;
+    box-shadow: 1px 1px 6px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: 0.1s;
+   width: 290px;
+  gap: 20px;
+
+}
+.favorite-grid .favorite-item:hover {
+    border: 2px solid rgb(204, 132, 200);
+    transform: scale(1.01);
+
+}
+.favorite-item img {
+   width: 280px;
+    height: 200px;
+    /* width: 100%; */
+    object-fit: cover;
+}
+.favorite-item h5 {
+    margin: 0;
+    font-size: 14px;
+}
+.remove-favorite:hover {
+    opacity: 0.7;
+}
+

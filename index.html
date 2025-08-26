@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Main Page</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/all.css">
+<link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar navbar-expand-sm">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">
+                <img src="images/logo.png" alt="Logo" style="width:100px;" class="rounded-pill">
+            </a>
+            <ul class="navbar-nav ms-auto" id="links">
+                <li class="nav-item">
+                    <a href="login.html"><button class="btn header-btn" type="button">login</button></a>
+                </li>
+                <li class="nav-item">
+                    <a href="register.html"><button class="btn header-btn" type="button">register</button></a>
+                </li>
+            </ul>
+
+            <ul id="user-info">
+                <li><a href="#" id="user"></a></li>
+                <li class="shopping-cart">
+                    <i class="fa fa-shopping-cart"></i>
+                    <span class="badge"></span>
+                    <div class="carts-prod">
+                        <div></div>
+                        <hr>
+                        <a href="CatProducts.html">view all products</a>
+                    </div>
+                </li>
+                <li><a href="#" id="logout"><button class="btn btn-logout">log out</button></a></li>
+            </ul>
+        </div>
+    </nav>
+</header>
+
+<!-- Search Section -->
+<section class="search">
+    <div class="container-fluid">
+        <div class="search-content d-flex justify-content-center">
+            <form action="#">
+                <select class="form-select" id="sel1" name="sellist1">
+                    <option>search by product name</option>
+                    <option>search by category</option>
+                </select>
+            </form>
+            <input type="text" class="form-control" placeholder="Search">
+            <button type="submit" class="btn search-btn">search</button>
+        </div>
+    </div>
+</section>
+
+<!-- Products Section -->
+<section class="home">
+    <div class="container-fluid">
+        <div class="products">
+            <div class="row d-flex justify-content-center" id="all-products">
+            <div class="col-lg-4 col-md-6 col-sm-12 ">
+
+                <!-- المنتجات هتظهر هنا من JS -->
+            </div>
+        </div>
+    </div>
+</section>
+
+</section>
+
+<script src="js/code.jquery.com_jquery-3.7.1.min.js"></script>
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

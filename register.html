@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>register page</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/all.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar navbar-expand-sm ">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="index.html">
+      <img src="images/logo.png" alt="Logo" style="width:100px;" class="rounded-pill">
+    </a>
+   
+            
+  </div>
+</nav>
+</header> 
+
+   <!-- <section class="section-form">
+   <h2>register user</h2>
+   <form action="">
+
+    <input type="text" placeholder="enter username" id="username">
+    <input type="email" placeholder="enter email" id="email">
+    <input type="password" placeholder="enter password" id="password">
+    <input type="submit" value="sign up" id="sigin-up">
+    <p>have an acount <a href="login.html">login</a></p>
+   </form>
+   </section> -->
+
+    <section class="section-form">
+<form action="/action_page.php">
+  <div class="d-flex ">
+  <div class="mb-3 mt-3 ">
+      <label for="email">first Name:</label>
+      <input type="text" class="form-control  form-control form-control-name " id="username" placeholder="Enter username" name="username">
+    </div>
+    <div class="mb-3 mt-3 ">
+      <label for="email">Last Name:</label>
+      <input type="text" class="form-control form-control-name " id="lastname" placeholder="Enter lastname" name="lastname">
+    </div>
+  </div>
+    <div class="mb-3 mt-3">
+      <label for="email">email:</label>
+      <input type="email" class="form-control" id="email" placeholder="Enter email" name="email">
+    </div>
+    <div class="mb-3">
+      <label for="pwd">Password:</label>
+      <input type="password" class="form-control" id="password" placeholder="Enter password" name="pswd">
+    </div>
+    <div class="form-check mb-3">
+      <label class="form-check-label">
+        <input class="form-check-input" type="checkbox" name="remember"> Remember me
+      </label>
+    </div>
+    
+        <input type="submit" value="sign up" id="sigin-up">
+    <p>have an acount? <a href="login.html">login</a></p>
+
+  </form>
+
+   </section> 
+
+       <script src="js/register.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/cdnjs.cloudflare.com_ajax_libs_popper.js_1.11.0_umd_popper.min.js"></script>
+    <script src="js/code.jquery.com_jquery-3.7.1.min.js"></script>
+
+</body>
+</html>
